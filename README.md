@@ -33,3 +33,6 @@ Avg Monthly Charges (Retained) | $61.31 |
 2. Investigate fiber optic service quality and pricing
 3. Focus retention efforts during first 90 days of customer lifecycle
 4. Encourage automatic payment enrollment
+
+## Author
+Vaishnavi
